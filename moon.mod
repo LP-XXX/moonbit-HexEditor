@@ -36,4 +36,5 @@ description = "Terminal hex editor & binary analysis toolkit: 20 format parsers,
 
 import {
   "moonbitlang/x@0.4.45",
+  "LP-XXX/moonmo@0.1.0",
 }

@@ -187,7 +187,7 @@ fn cmd_search(argv : Array[String]) -> Unit {
         println("Not found.")
         return
       }
-      println("Found \{count} match(es):")
+      println(search_summary(count))
       let show = if count < 10 { count } else { 10 }
       for idx = 0; idx < show; idx = idx + 1 {
         let off = results[idx]

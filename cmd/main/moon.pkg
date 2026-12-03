@@ -3,6 +3,7 @@ import {
   "moonbitlang/core/debug",
   "moonbitlang/core/env",
   "moonbitlang/x/fs",
+  "LP-XXX/moonmo",
 }
 
 supported_targets = "native"
